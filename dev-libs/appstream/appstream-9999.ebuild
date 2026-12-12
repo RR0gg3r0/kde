@@ -29,7 +29,7 @@ RDEPEND="
 	>=dev-libs/glib-2.62:2
 	dev-libs/libxml2:2=
 	>=dev-libs/libxmlb-0.3.14:=
-	dev-libs/libyaml
+	dev-libs/libfyaml
 	dev-libs/snowball-stemmer:=
 	>=net-misc/curl-7.62
 	introspection? ( >=dev-libs/gobject-introspection-1.56:= )
